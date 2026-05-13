@@ -5,3 +5,6 @@ The database contains details including student ID, student name, department, ag
 Worked with MySQL database environment to execute queries and test database functionality. The project improved practical knowledge of database design, relational tables, query execution, and record management. It also enhanced understanding of primary keys, constraints, and data organization methods used in real-world database systems.
 
 This project helped in developing problem-solving skills and practical experience in SQL programming and database operations. The Student Management System demonstrates the ability to design structured databases and implement efficient data management solutions suitable for academic and administrative applications.
+
+output >>>>>>>>>>>>
+<img width="296" height="108" alt="Screenshot 2026-05-13 144054" src="https://github.com/user-attachments/assets/6458fb97-8f7d-4972-91e3-2d8446a8bd33" />
