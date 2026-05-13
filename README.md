@@ -8,3 +8,6 @@ This project helped in developing problem-solving skills and practical experienc
 
 output >>>>>>>>>>>>
 <img width="296" height="108" alt="Screenshot 2026-05-13 144054" src="https://github.com/user-attachments/assets/6458fb97-8f7d-4972-91e3-2d8446a8bd33" />
+<img width="537" height="120" alt="Screenshot 2026-05-13 144048" src="https://github.com/user-attachments/assets/f88d0b65-63f3-4da7-a0a2-ff1578ccb420" />
+<img width="517" height="147" alt="Screenshot 2026-05-13 144041" src="https://github.com/user-attachments/assets/d8bc266b-3bd9-4332-a796-0e72057037ba" />
+
