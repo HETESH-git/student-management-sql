@@ -1,0 +1,7 @@
+Developed a Student Management System using SQL and MySQL database to efficiently store, manage, and retrieve student information. The project was designed to perform database management operations such as inserting new student records, updating existing details, deleting records, and viewing stored information. Implemented CRUD operations using SQL queries to improve understanding of relational database concepts and data handling techniques.
+
+The database contains details including student ID, student name, department, age, email, and marks. Used SQL commands such as CREATE DATABASE, CREATE TABLE, INSERT, SELECT, UPDATE, DELETE, GROUP BY, and WHERE clauses to manage and analyze student data. The project also includes result filtering and department-wise average mark calculation for better data analysis and reporting.
+
+Worked with MySQL database environment to execute queries and test database functionality. The project improved practical knowledge of database design, relational tables, query execution, and record management. It also enhanced understanding of primary keys, constraints, and data organization methods used in real-world database systems.
+
+This project helped in developing problem-solving skills and practical experience in SQL programming and database operations. The Student Management System demonstrates the ability to design structured databases and implement efficient data management solutions suitable for academic and administrative applications.
